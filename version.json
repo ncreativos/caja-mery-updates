@@ -1,7 +1,7 @@
 {
-  "version": 60,
-  "sha256": "33b03094274a16c89f3cebe67d552912759715b5e3ef3c18e8964ba19d68fda8",
-  "notas": "v60: la caja sube una copia de las operaciones (cobros con cuenta de destino, gastos, pagos, cierres) para consultarlas desde el conector de Claude de conciliacion. Solo lectura, sin telefonos ni direcciones.",
-  "tag": "v60",
+  "version": 61,
+  "sha256": "3f146547b57366dcd33e5becd40c4a6ca0b960d96f8e81a687c75550d2bcb5fa",
+  "notas": "v61: bebidas en la comanda según el pedido (Configuración › Comanda: mostrador, PediFácil retiro, salón y delivery; vienen prendidos mostrador y retiro), el pago Gratis y la comida de empleado piden la clave al elegirlos, y comidas gratis que se acumulan (hasta 3 por mes) para quien se habilite en el local",
+  "tag": "v61",
   "exe": "CajaMeryJane.exe"
 }
