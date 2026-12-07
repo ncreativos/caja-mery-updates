@@ -1,7 +1,7 @@
 {
-  "version": 61,
-  "sha256": "3f146547b57366dcd33e5becd40c4a6ca0b960d96f8e81a687c75550d2bcb5fa",
-  "notas": "v61: bebidas en la comanda según el pedido (Configuración › Comanda: mostrador, PediFácil retiro, salón y delivery; vienen prendidos mostrador y retiro), el pago Gratis y la comida de empleado piden la clave al elegirlos, y comidas gratis que se acumulan (hasta 3 por mes) para quien se habilite en el local",
-  "tag": "v61",
+  "version": 62,
+  "sha256": "d15ec8da9680951bc5709dde455132431a052c88aa3f809a39fadec5bf7a87fc",
+  "notas": "Envío por zona en PediFácil: Configuración › Envío por zona (Z1 800, Z2 1500, Z3 2300); al confirmar en Zona 2/3 se suma la diferencia. Zona 3 nueva en toda la caja con precio propio para el repartidor.",
+  "tag": "v62",
   "exe": "CajaMeryJane.exe"
 }
