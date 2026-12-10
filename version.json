@@ -1,7 +1,7 @@
 {
-  "version": 62,
-  "sha256": "d15ec8da9680951bc5709dde455132431a052c88aa3f809a39fadec5bf7a87fc",
-  "notas": "Envío por zona en PediFácil: Configuración › Envío por zona (Z1 800, Z2 1500, Z3 2300); al confirmar en Zona 2/3 se suma la diferencia. Zona 3 nueva en toda la caja con precio propio para el repartidor.",
-  "tag": "v62",
+  "version": 63,
+  "sha256": "72cb16b0cb55541e099d8fc8ca9dca2fd112ee6b101dd3282c4fd755d5aff852",
+  "notas": "Aviso de liquidacion repetida: si a la misma persona ya se le liquido en el turno, la caja avisa antes de guardar (y por Telegram si la confirman igual).",
+  "tag": "v63",
   "exe": "CajaMeryJane.exe"
 }
