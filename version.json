@@ -1,7 +1,7 @@
 {
-  "version": 63,
-  "sha256": "72cb16b0cb55541e099d8fc8ca9dca2fd112ee6b101dd3282c4fd755d5aff852",
-  "notas": "Aviso de liquidacion repetida: si a la misma persona ya se le liquido en el turno, la caja avisa antes de guardar (y por Telegram si la confirman igual).",
-  "tag": "v63",
+  "version": 64,
+  "sha256": "bec4e6de9727226cfa51ad474d671e6bd91991ab5d31626221ec6336197731cb",
+  "notas": "Avisa en pantalla cuando llega una transferencia.",
+  "tag": "v64",
   "exe": "CajaMeryJane.exe"
 }
