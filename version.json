@@ -1,7 +1,7 @@
 {
-  "version": 64,
-  "sha256": "bec4e6de9727226cfa51ad474d671e6bd91991ab5d31626221ec6336197731cb",
-  "notas": "Avisa en pantalla cuando llega una transferencia.",
-  "tag": "v64",
+  "version": 65,
+  "sha256": "c4616a0de71549f254d59e835dc8e91eb86210c9a51a06fb7ce9f9e16fe6d897",
+  "notas": "Club Mery: puntos por compra (1 punto cada $1.000, 200 puntos = una hamburguesa gratis) en mostrador, mesas y PediFácil.",
+  "tag": "v65",
   "exe": "CajaMeryJane.exe"
 }
