@@ -1,7 +1,7 @@
 {
-  "version": 65,
-  "sha256": "c4616a0de71549f254d59e835dc8e91eb86210c9a51a06fb7ce9f9e16fe6d897",
-  "notas": "Club Mery: puntos por compra (1 punto cada $1.000, 200 puntos = una hamburguesa gratis) en mostrador, mesas y PediFácil.",
-  "tag": "v65",
+  "version": 66,
+  "sha256": "a199d559513bd8a7119263e80251d4e3a3a10def52e6299e6c888673739a5d23",
+  "notas": "Club Mery: cada 10 compras, una hamburguesa gratis (en lugar de los puntos), en mostrador, mesas y PediFácil.",
+  "tag": "v66",
   "exe": "CajaMeryJane.exe"
 }
