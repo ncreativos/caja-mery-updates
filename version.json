@@ -1,7 +1,7 @@
 {
-  "version": 67,
-  "sha256": "4d634d50c3c8f5af026075aeb7485ef8bca77cb04dbac6ea60eed4d2d5c33972",
-  "notas": "Club Mery: se puede sumar la compra con la mesa ya cobrada. Las autorizaciones muestran dia y hora.",
-  "tag": "v67",
+  "version": 68,
+  "sha256": "10523b2b01e7af8f910025151cd50be582fa89357b7a20b5d7ea77d09a68004d",
+  "notas": "Reportes pide clave de supervisor o dueño. El Historial muestra el turno de cada venta y liquidacion.",
+  "tag": "v68",
   "exe": "CajaMeryJane.exe"
 }
