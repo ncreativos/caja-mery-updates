@@ -1,7 +1,7 @@
 {
-  "version": 68,
-  "sha256": "10523b2b01e7af8f910025151cd50be582fa89357b7a20b5d7ea77d09a68004d",
-  "notas": "Reportes pide clave de supervisor o dueño. El Historial muestra el turno de cada venta y liquidacion.",
-  "tag": "v68",
+  "version": 69,
+  "sha256": "eaaf8f45185362e5f5dbd0c9d4892cf9be680cd5ef051f6d622d7f84280d4054",
+  "notas": "Aviso de control de stock en la pagina de pedidos. Pide confirmar montos raros y motivo si la apertura no coincide. Los avisos de Telegram se reintentan.",
+  "tag": "v69",
   "exe": "CajaMeryJane.exe"
 }
