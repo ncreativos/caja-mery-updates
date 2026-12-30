@@ -1,7 +1,7 @@
 {
-  "version": 69,
-  "sha256": "eaaf8f45185362e5f5dbd0c9d4892cf9be680cd5ef051f6d622d7f84280d4054",
-  "notas": "Aviso de control de stock en la pagina de pedidos. Pide confirmar montos raros y motivo si la apertura no coincide. Los avisos de Telegram se reintentan.",
-  "tag": "v69",
+  "version": 70,
+  "sha256": "0e08b62da2a64c742eb1d395af615a70cb72b03304c8cc2be168cd94b4a721ac",
+  "notas": "PediFácil en efectivo queda solo como pendiente de caja hasta que se entrega y se reingresa. Aviso al cerrar si falta reingresar.",
+  "tag": "v70",
   "exe": "CajaMeryJane.exe"
 }
