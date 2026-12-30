@@ -1,7 +1,7 @@
 {
-  "version": 70,
-  "sha256": "0e08b62da2a64c742eb1d395af615a70cb72b03304c8cc2be168cd94b4a721ac",
-  "notas": "PediFácil en efectivo queda solo como pendiente de caja hasta que se entrega y se reingresa. Aviso al cerrar si falta reingresar.",
-  "tag": "v70",
+  "version": 71,
+  "sha256": "a55e0f42f94da09efa8e52eb09cbb6655e15d3e69d94ef57f81895870b4768cb",
+  "notas": "Factura electrónica (ARCA), apagada de fábrica: solo se prende en Korn. El resto sigue igual.",
+  "tag": "v71",
   "exe": "CajaMeryJane.exe"
 }
